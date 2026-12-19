@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090b12">
+<meta name="robots" content="noindex,nofollow">
+<title>石家庄大专仔小石的个人网站</title>
+<style>
+:root{--bg:#090b12;--panel:#121725;--panel2:#171f30;--line:#ffffff18;--text:#f4f6ff;--muted:#a5aec2;--purple:#a78bfa;--pink:#ff83b7;--cyan:#65e6dc;--yellow:#ffd166;--red:#ff7185}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 10% 0%,#6d43b333,transparent 32rem),radial-gradient(ellipse at 95% 30%,#1e9b9b22,transparent 30rem),var(--bg);color:var(--text);font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.13;background-image:radial-gradient(#fff  .6px,transparent .6px);background-size:22px 22px;z-index:-1}
+a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+header{height:72px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{font-weight:900;letter-spacing:.03em;display:flex;align-items:center;gap:10px}.brand i{font-style:normal;background:linear-gradient(135deg,var(--purple),var(--pink));padding:8px 10px;border-radius:12px}
+.tag,.pill{font-size:11px;color:#d5d9e8;border:1px solid var(--line);border-radius:99px;padding:7px 11px;background:#ffffff08}
+nav{display:flex;gap:16px;flex-wrap:wrap}nav a{font-size:12px;color:var(--muted)}nav a:hover{color:white}
+.hero{min-height:570px;display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:30px;padding:72px 0;position:relative}
+.eyebrow{display:inline-flex;gap:9px;align-items:center;border:1px solid #a78bfa55;color:#d9cfff;background:#a78bfa12;border-radius:99px;padding:8px 13px;font-size:12px}
+.dot{width:7px;height:7px;background:var(--cyan);border-radius:50%;box-shadow:0 0 12px var(--cyan)}
+h1{font-size:clamp(38px,6.5vw,76px);line-height:1.12;letter-spacing:-.055em;margin:23px 0 14px;font-weight:1000}
+.grad{background:linear-gradient(100deg,#fff 5%,#c9baff 48%,#ff9dce 95%);color:transparent;background-clip:text}.producer{display:inline-flex;align-items:center;gap:8px;margin:0 0 20px;padding:10px 15px;border:1px solid #ff83b766;border-radius:12px;background:linear-gradient(100deg,#a78bfa22,#ff83b722);color:#ffe0f0;font-size:14px;font-weight:850;letter-spacing:.04em;box-shadow:0 8px 28px #a78bfa18}.producer strong{color:#fff;text-shadow:0 0 16px #ff83b788}
+.lead{max-width:650px;color:#c1c8d8;line-height:1.9;font-size:16px}.lead b{color:white}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.btn{border:1px solid var(--line);background:#ffffff0c;color:var(--text);padding:12px 16px;border-radius:13px;cursor:pointer;transition:.2s}
+.btn:hover{transform:translateY(-2px);border-color:#a78bfa88;background:#a78bfa1c}.primary{border:0;color:#171225;font-weight:900;background:linear-gradient(110deg,#c8b8ff,#ffaed0)}
+.hero-art{aspect-ratio:1;max-width:380px;width:100%;justify-self:center;border:1px solid #ffffff20;border-radius:50%;display:grid;place-items:center;position:relative;background:radial-gradient(circle,#a78bfa20,transparent 65%);box-shadow:0 0 100px #a78bfa18}
+.hero-art:before,.hero-art:after{content:"";position:absolute;inset:9%;border:1px dashed #a78bfa66;border-radius:50%;animation:spin 28s linear infinite}.hero-art:after{inset:23%;border-color:#65e6dc66;animation-direction:reverse;animation-duration:19s}
+.monolith{font-size:clamp(90px,16vw,150px);filter:drop-shadow(0 12px 35px #a78bfa66);animation:bob 4s ease-in-out infinite}
+.orbit{position:absolute;font-size:30px}.o1{top:4%;left:48%}.o2{right:2%;top:48%}.o3{bottom:6%;left:28%}.o4{top:22%;left:5%}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes bob{50%{transform:translateY(-13px) rotate(4deg)}}
+section{padding:35px 0 45px}.section-head{margin-bottom:18px}.kicker{color:var(--cyan);font-size:10px;letter-spacing:.18em;font-weight:900;margin:0 0 8px}h2{font-size:clamp(25px,4vw,34px);margin:0;letter-spacing:-.04em}.sub{color:var(--muted);font-size:13px;line-height:1.8;margin:8px 0 0}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}.card{border:1px solid var(--line);border-radius:21px;background:linear-gradient(145deg,#182033e8,#101522e8);padding:22px;box-shadow:0 18px 55px #0004;position:relative;overflow:hidden}.card:after{content:"";position:absolute;width:130px;height:130px;right:-75px;top:-75px;border-radius:50%;background:#a78bfa1c;filter:blur(5px);pointer-events:none}
+.profile{grid-column:span 7}.stats{grid-column:span 5;display:grid;grid-template-columns:1fr 1fr;gap:10px}.stat{border:1px solid var(--line);border-radius:17px;padding:17px;background:#151c2b}.num{font-size:28px;font-weight:1000;color:#d8ceff;display:block}.label{font-size:11px;color:var(--muted)}
+.person{display:flex;align-items:center;gap:13px;margin-bottom:14px}.avatar{width:54px;height:54px;display:grid;place-items:center;border-radius:17px;background:linear-gradient(135deg,#a78bfa55,#ff83b744);font-size:29px}.person h3{margin:0;font-size:20px}.person p{margin:4px 0 0;color:var(--muted);font-size:12px}.copy{color:#c3cadb;font-size:13px;line-height:1.9;margin:0}
+.pills{display:flex;flex-wrap:wrap;gap:7px;margin-top:15px}.pill{padding:6px 9px}
+.three{grid-column:span 4;min-height:160px}.emoji{font-size:26px}.card h3{margin:12px 0 7px;font-size:16px}.card p{color:var(--muted);font-size:13px;line-height:1.8}.three p{margin:0}
+.quote{border-color:#ff83b744;background:linear-gradient(130deg,#623d702e,#141a29)}.quote-text{font-size:clamp(20px,3vw,29px);line-height:1.6;font-weight:850;margin:13px 0 22px!important;color:#fff!important}.quote-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;color:var(--muted);font-size:11px}
+.simulator{grid-column:span 7}.sim-result{font-size:18px;font-weight:850;color:#e6dcff;min-height:58px;line-height:1.6;margin:12px 0}
+.verdict{grid-column:span 5}.meter{height:9px;border-radius:99px;background:#ffffff12;overflow:hidden;margin:12px 0}.meter span{display:block;width:87%;height:100%;background:linear-gradient(90deg,var(--cyan),var(--purple),var(--pink));border-radius:99px}
+.achievement{grid-column:span 3;text-align:left;min-height:140px}.achievement strong{display:block;color:#ffe0a0;margin-top:9px}.achievement small{color:var(--muted);line-height:1.6}
+.quiz{display:grid;gap:12px}.quiz-option{width:100%;text-align:left}.quiz-result{font-weight:800;color:#d9ceff;min-height:28px}
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.phase{border-left:2px solid #a78bfa;padding:5px 0 5px 13px}.phase b{display:block;font-size:13px}.phase span{font-size:11px;color:var(--muted)}
+footer{text-align:center;padding:32px 0 45px;color:#788198;font-size:11px;line-height:1.9;border-top:1px solid var(--line)}
+.toast{position:fixed;z-index:10;bottom:22px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#1a2030;border:1px solid #ffffff25;padding:12px 17px;border-radius:13px;box-shadow:0 15px 45px #0008;font-size:13px;transition:.25s;text-align:center;max-width:calc(100% - 30px)}.toast.show{opacity:1;transform:translate(-50%,0)}
+.overlay{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:20px;background:#05070dcc;backdrop-filter:blur(10px);opacity:0;pointer-events:none;transition:.2s}.overlay.show{opacity:1;pointer-events:auto}.modal{width:min(460px,100%);padding:28px;border:1px solid #ffffff30;border-radius:23px;background:#171d2d;text-align:center}.modal .big{font-size:58px}.modal h3{font-size:22px;margin:8px 0}.modal p{color:var(--muted);font-size:13px;line-height:1.8}
+.rain{position:fixed;top:-40px;z-index:15;pointer-events:none;animation:fall 3.5s linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(500deg);opacity:.1}}
+@media(max-width:760px){.wrap{width:calc(100% - 28px)}header{height:auto;min-height:65px}nav{display:none}.hero{grid-template-columns:1fr;padding:60px 0 25px;min-height:unset}.hero-art{width:230px;margin:15px auto 0}.monolith{font-size:90px}.profile,.stats,.simulator,.verdict{grid-column:span 12}.three{grid-column:span 12;min-height:unset}.achievement{grid-column:span 6}.timeline{grid-template-columns:1fr 1fr}.quote-foot{align-items:flex-start;flex-direction:column}.card{padding:19px}section{padding:27px 0 35px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="brand"><i>🗿</i> 石慧宇特别档案局</div><span class="tag">CLASSIFIED? 其实并没有</span><nav><a href="#profile">人物档案</a><a href="#reports">研究报告</a><a href="#sim">模拟器</a><a href="#trial">终极审判</a></nav></header>
+<main>
+<section class="hero" id="top">
+<div>
+<div class="eyebrow"><span class="dot"></span> 民间重点观察对象 · 档案编号 SHY-001</div>
+<h1><span class="grad">石家庄大专仔</span><br>小石的个人网站</h1>
+<div class="producer">✦ 制作人：<strong>Sora_Harukano</strong></div>
+<p class="lead">来一个石家庄信工学院的搭子 要求不是自我意识过剩的自恋背头大专仔 不是为了女神自我意淫选择职高发现被套路的 不是追求喜欢的女生发现别一直吊着的 不认野爹Rain的 不喜欢导管子的 每天坚持洗漱的</p>
+<div class="actions"><button class="btn primary" id="start">⚡ 启动慧宇观察程序</button><button class="btn" id="rainBtn">🗿 召唤石像雨</button></div>
+<p class="sub">友情提示：点击中间的石像，可能触发未知现象。</p>
+</div>
+<div class="hero-art" id="monolith"><span class="orbit o1">📡</span><span class="orbit o2">🥔</span><span class="orbit o3">🛸</span><span class="orbit o4">🍟</span><div class="monolith">🗿</div></div>
+</section>
+<section id="profile"><div class="section-head"><p class="kicker">01 / SUBJECT DATABASE</p><h2>人物基础档案</h2><p class="sub">资料来源：朋友口述、民间传闻，以及研究员不太可靠的想象力。</p></div>
+<div class="grid">
+<article class="card profile"><div class="person"><div class="avatar">🕶️</div><div><h3>石慧宇 <span style="color:var(--pink);font-size:11px">● 档案已建立</span></h3><p>石家庄信息工程学院 · 在读（据朋友提供）</p></div></div>
+<p class="copy">身份：一名普通的石家庄死大专仔。<br>主要活动：导管子 找女的撩骚。<br>核心特征：自我意识过剩的臭黑鬼。<br>研究结论：扎啤。</p>
+<div class="pills"><span class="pill">🧠 脑回路：未知协议</span><span class="pill">🔋 精神状态：动态变化</span><span class="pill">🗿 石化抗性：MAX</span><span class="pill">📶 信号：看心情</span></div></article>
+<div class="stats"><div class="stat"><span class="num">∞</span><span class="label">迷惑行为理论上限</span></div><div class="stat"><span class="num">404</span><span class="label">脑回路偶尔未找到</span></div><div class="stat"><span class="num">2%</span><span class="label">早八灵魂在线率</span></div><div class="stat"><span class="num">99+</span><span class="label">待解释谜团数量</span></div></div>
+</div></section>
+<section id="reports"><div class="section-head"><p class="kicker">02 / FIELD RESEARCH</p><h2>民间研究报告</h2><p class="sub">研究方法不明，研究经费为零，结论却异常自信。</p></div>
+<div class="grid">
+<article class="card three"><div class="emoji">🧭</div><h3>方向感：薛定谔型</h3><p>当事人可能同时知道自己要去哪，也可能完全不知道。导航软件表示：这单我尽力了。</p></article>
+<article class="card three"><div class="emoji">🔋</div><h3>行动力：按需加载</h3><p>计划制定阶段表现极其出色。至于执行阶段，系统提示：当前服务暂不可用。</p></article>
+<article class="card three"><div class="emoji">🧠</div><h3>思维模式：量子态</h3><p>在被观察之前，无法确定他到底在认真思考，还是单纯放空。</p></article>
+<article class="card three"><div class="emoji">🍟</div><h3>能量补给：未公开</h3><p>研究员推测，薯条可能是维持该个体稳定运行的重要能源之一。</p></article>
+<article class="card three"><div class="emoji">🛌</div><h3>时间管理：弹性宇宙</h3><p>“马上”是一个时间单位，但其具体长度暂时无法通过国际单位制测定。</p></article>
+<article class="card three"><div class="emoji">🗿</div><h3>抗压能力：看情况</h3><p>面对普通事件可能波澜不惊，面对突发状况则可能现场生成全新表情包。</p></article>
+</div></section>
+<section><div class="section-head"><p class="kicker">03 / RANDOM TRANSMISSION</p><h2>宇式语录生成器</h2><p class="sub">以下均为AI式虚构段子，不代表当事人真实说过。</p></div>
+<article class="card quote"><div class="tag">SHY QUOTE ENGINE · 随机播报</div><p class="quote-text" id="quote">“我不是拖延，我只是在等待一个适合开始的宇宙时间点。”</p><div class="quote-foot"><span>石慧宇语录模拟系统 · 可信度：请勿当真</span><button class="btn" id="nextQuote">再生成一句 ↻</button></div></article></section>
+<section id="sim"><div class="section-head"><p class="kicker">04 / SIMULATION ROOM</p><h2>慧宇行为模拟器</h2><p class="sub">点击按钮，模拟系统将随机预测石慧宇此刻可能正在做什么。</p></div>
+<div class="grid"><article class="card simulator"><div class="tag">LIVE SIMULATION / 在线模拟</div><div class="sim-result" id="simResult">等待启动……请按下方按钮开始推演。</div><button class="btn primary" id="simulate">▶ 开始模拟</button></article>
+<article class="card verdict"><div class="tag">SYSTEM EVALUATION</div><h3>当前研究进度</h3><p>关于石慧宇的研究已经取得重大进展：我们确认了研究对象确实存在。</p><div class="meter"><span></span></div><p>可解释程度：约 13.7%（纯属编造）</p></article></div></section>
+<section><div class="section-head"><p class="kicker">05 / ACHIEVEMENT UNLOCKED</p><h2>人生荣誉成就墙</h2><p class="sub">没有奖杯也没关系，精神荣誉先安排上。</p></div>
+<div class="grid">
+<div class="card achievement"><div class="emoji">🏅</div><strong>迷惑行为艺术家</strong><small>在不经意间让旁观者陷入沉思。</small></div>
+<div class="card achievement"><div class="emoji">🎓</div><strong>民间脑科学荣誉博士</strong><small>论文题目：《我也不知道我在想什么》。</small></div>
+<div class="card achievement"><div class="emoji">🛸</div><strong>地球临时体验官</strong><small>已完成基础人类生活体验。</small></div>
+<div class="card achievement"><div class="emoji">🗿</div><strong>石像亲和力大师</strong><small>与自己的姓氏达成深度共鸣。</small></div>
+</div></section>
+<section id="trial"><div class="section-head"><p class="kicker">06 / FINAL REVIEW</p><h2>终极审判：你了解石慧宇吗？</h2><p class="sub">请凭直觉作答。没有标准答案，因为出题人也不知道。</p></div>
+<article class="card"><div class="quiz"><b id="question">问题 1：如果石慧宇说“我马上就来”，你认为这意味着？</b><button class="btn quiz-option" data-answer="A">A. 他真的马上就来</button><button class="btn quiz-option" data-answer="B">B. 时间概念进入相对论阶段</button><button class="btn quiz-option" data-answer="C">C. 建议先点一份外卖</button><div class="quiz-result" id="quizResult"></div><button class="btn" id="nextQuestion" hidden>下一题 →</button></div></article></section>
+<section><div class="section-head"><p class="kicker">07 / CHRONICLE</p><h2>观察日志（虚构）</h2></div><article class="card"><div class="timeline"><div class="phase"><b>档案建立</b><span>研究员决定认真胡说八道</span></div><div class="phase"><b>初步观察</b><span>发现无法用常规逻辑解释</span></div><div class="phase"><b>扩大研究</b><span>新增模拟器与成就系统</span></div><div class="phase"><b>未来计划</b><span>继续观察，暂不下结论</span></div></div></article></section>
+</main>
+<footer>石慧宇特别档案局 · 民间娱乐项目<br>本网站内容为虚构段子与朋友间玩笑，不构成真实评价，不代表当事人观点。<br>本站不收集访客信息，不提供公开留言入口。个人联系方式不在此展示。<br><span style="color:#a78bfa">小彩蛋：试试连续点击顶部石像 5 次。</span></footer>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="overlay" id="modal" role="dialog" aria-modal="true"><div class="modal"><div class="big">🗿</div><h3>隐藏协议已解锁</h3><p>恭喜你发现了 SHY-001 隐藏档案。系统给出的最终结论是：石慧宇，暂时无法被完全理解。<br><b>建议：保持观察，切勿尝试用常识解释一切。</b></p><button class="btn primary" id="closeModal">确认并继续观察</button></div></div>
+<script>
+const $=id=>document.getElementById(id);let toastTimer;
+function toast(s){$('toast').textContent=s;$('toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.remove('show'),2400)}
+const quotes=['“我不是拖延，我只是在等待一个适合开始的宇宙时间点。”','“人生就像开盲盒，我连盒子在哪都没找到。”','“我当然有计划，只不过计划暂时不方便执行。”','“不要问我在干嘛，我也在等系统给我解释。”','“我不是迷路，我在给地图增加探索数据。”','“今天先这样，明天的我会感谢今天没做决定的我。”','“我已经认真思考过了，结论是先吃点东西。”','“不是我不合群，是我的网络协议比较特殊。”','“我有自己的节奏，只是节奏有时候不太稳定。”','“这件事很复杂，建议下次再复杂。”'];
+$('nextQuote').onclick=()=>{$('quote').textContent=quotes[Math.floor(Math.random()*quotes.length)];toast('宇式语录已重新生成')};
+function rain(){const e=['🗿','🥔','🤨','🍟','📡','🛸','💀','🫡'];for(let i=0;i<42;i++){let x=document.createElement('span');x.className='rain';x.textContent=e[Math.floor(Math.random()*e.length)];x.style.left=Math.random()*100+'vw';x.style.fontSize=18+Math.random()*25+'px';x.style.animationDuration=2.3+Math.random()*2+'s';document.body.appendChild(x);setTimeout(()=>x.remove(),4700)}toast('警告：石慧宇浓度突破安全阈值！')}
+$('rainBtn').onclick=rain;$('start').onclick=()=>{rain();$('simResult').textContent='观察程序已启动：检测到目标正在以未知方式运行。';$('sim').scrollIntoView({behavior:'smooth'})};
+let clicks=0;$('monolith').onclick=()=>{clicks++;if(clicks>=5){$('modal').classList.add('show');clicks=0}else toast('石像受到点击：'+clicks+'/5')};
+$('closeModal').onclick=()=>$('modal').classList.remove('show');$('modal').onclick=e=>{if(e.target===$('modal'))$('modal').classList.remove('show')};
+const events=['正在思考一个暂时没有必要思考的问题。','正在刷新精神状态……刷新失败，请稍后再试。','正在认真规划未来，规划内容：等会儿再说。','正在执行高难度任务：从床上/椅子上起身。','正在研究薯条与宇宙起源之间的关系。','当前状态：看起来在线，实际上灵魂不一定在。','系统推测：可能正在寻找手机，而手机就在手里。','正在进行战略性发呆，请勿打扰。'];
+$('simulate').onclick=()=>{$('simResult').textContent=events[Math.floor(Math.random()*events.length)];toast('模拟完成：结果仅供娱乐')};
+const questions=[['问题 1：如果石慧宇说“我马上就来”，你认为这意味着？',['A. 他真的马上就来','B. 时间概念进入相对论阶段','C. 建议先点一份外卖']],['问题 2：当研究员试图理解石慧宇时，最合理的策略是？',['A. 继续深入研究','B. 先喝口水冷静一下','C. 暂停研究并尊重未知']],['问题 3：石慧宇的隐藏属性最可能是什么？',['A. 脑回路随机生成','B. 普通人类基础款','C. 尚未解锁的神秘角色']]];
+let qi=0,score=0,answered=false;
+function showQ(){ $('question').textContent=questions[qi][0];document.querySelectorAll('.quiz-option').forEach((b,i)=>{b.textContent=questions[qi][1][i];b.disabled=false;b.style.opacity='1'});$('quizResult').textContent='';$('nextQuestion').hidden=true;answered=false}
+document.querySelectorAll('.quiz-option').forEach((b,i)=>b.onclick=()=>{if(answered)return;answered=true;score++;document.querySelectorAll('.quiz-option').forEach(x=>x.disabled=true);$('quizResult').textContent=['判定：你选择了一个充满希望的答案。','判定：你已经开始理解未知的边界。','判定：恭喜，你拥有相当成熟的观察者心态。'][i];$('nextQuestion').hidden=false;$('nextQuestion').textContent=qi===2?'查看最终鉴定 →':'下一题 →'});
+$('nextQuestion').onclick=()=>{if(qi<2){qi++;showQ()}else{$('question').textContent='终极鉴定完成';$('quizResult').textContent='鉴定结果：你已获得「石慧宇民间观察员」资格。理解程度：不可量化。';$('nextQuestion').hidden=true;toast('审判结束，档案已封存')}};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('modal').classList.remove('show');if(e.key.toLowerCase()==='s')window.__keys=(window.__keys||'')+'s';else if(e.key.toLowerCase()==='h')window.__keys=(window.__keys||'')+'h';else if(e.key.toLowerCase()==='y')window.__keys=(window.__keys||'')+'y';else window.__keys='';window.__keys=(window.__keys||'').slice(-3);if(window.__keys==='shy'){$('modal').classList.add('show');window.__keys=''}});
+</script>
+</body></html>
